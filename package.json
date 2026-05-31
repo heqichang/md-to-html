@@ -1,0 +1,27 @@
+{
+  "name": "md2html",
+  "version": "1.0.0",
+  "description": "Convert Markdown files to HTML with syntax highlighting",
+  "bin": {
+    "md2html": "./bin/md2html.js"
+  },
+  "main": "src/converter.js",
+  "scripts": {
+    "test": "node bin/md2html.js test.md -o test.html"
+  },
+  "keywords": [
+    "markdown",
+    "html",
+    "converter",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "highlight.js": "^11.9.0",
+    "markdown-it": "^14.0.0",
+    "markdown-it-sub": "^2.0.0",
+    "markdown-it-task-lists": "^2.1.1"
+  }
+}
